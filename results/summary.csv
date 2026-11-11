@@ -1,0 +1,2 @@
+rmse,mae,rank_ic,directional_accuracy,folds,mean_gross_spread,assumed_round_trip_cost,mean_net_spread,positive_net_fold_share,rank_ic_ci_low,rank_ic_ci_high,n_oos_events
+0.030889980447037644,0.0247537648787884,0.08619900239958407,0.5192307692307693,4.0,0.011795216911372544,0.003,0.008795216911372547,1.0,-0.020230908544283093,0.1784991353148048,468.0

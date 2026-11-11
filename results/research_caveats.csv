@@ -1,0 +1,5 @@
+check,status,interpretation
+synthetic_data,demo_only,"Software validation, not investment evidence."
+point_in_time_text,implemented,Features are fitted inside each historical training fold.
+price_and_universe_data,vendor_required,Use survivorship-free returns and historical identifiers for live research.
+multiple_testing,review_required,"Treat the grid as diagnostics, not independent discoveries."

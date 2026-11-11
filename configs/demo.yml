@@ -1,0 +1,18 @@
+seed: 17
+n_issuers: 36
+n_periods: 18
+form_type: 10-K
+label_horizon_days: 5
+embargo_days: 5
+min_train_events: 180
+n_splits: 4
+tfidf:
+  max_features: 2500
+  min_df: 3
+  ngram_range: [1, 2]
+model:
+  alpha: 8.0
+portfolio:
+  quantile: 0.2
+  round_trip_cost_bps: 15.0
+
