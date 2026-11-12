@@ -32,8 +32,8 @@ small, the lower vocabulary settings are more informative here than the producti
 limit in the main configuration. On real filings, the grid should be selected using an
 inner validation period, then evaluated once on a locked final test period.
 
-The correct interview conclusion is therefore restrained: the repository demonstrates a
-point-in-time NLP research process, leakage controls, model diagnostics and production
-boundaries. The generated numbers demonstrate expected program behavior. They are not
+My conclusion is deliberately restrained. The repository shows that the point-in-time
+NLP process, leakage controls, diagnostics and data boundaries work together as intended.
+The generated numbers are useful for checking program behaviour, but they are not
 evidence that SEC filing language earns investment returns in real markets.
 

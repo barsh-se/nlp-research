@@ -1,16 +1,17 @@
 # SEC Filing NLP Research
 
-This repository studies a practical question: **does a change in the language of a
-corporate filing contain information about short-horizon event risk?** It implements a
-point-in-time research pipeline from raw SEC documents to out-of-sample predictions,
-diagnostics and a cost-adjusted event portfolio.
+I started this project to learn how unstructured financial text can be handled with the
+same care as market data. The question is deliberately narrow: **does a change in the
+language of a corporate filing contain information about short-horizon event risk?**
+The repository follows that question from raw SEC documents to out-of-sample
+predictions, diagnostics and a simple cost-adjusted event portfolio.
 
-The aim is not to present a magic sentiment score. Financial disclosures are long,
-repetitive and shaped by regulation. The useful engineering problem is to preserve
-document timestamps, parse consistent sections, learn a vocabulary only from the past,
-measure whether language generalizes, and make model failures visible.
+There is no attempt to turn a filing into a magic sentiment score. Financial disclosures
+are long, repetitive and shaped by regulation. The interesting part is building a
+process that respects document timestamps, extracts consistent sections, learns only
+from past language and makes weak or unstable results visible.
 
-## What the project demonstrates
+## What the project covers
 
 | Area | Evidence in the repository |
 |---|---|
@@ -48,7 +49,7 @@ The project therefore treats data timing and evaluation design as part of the mo
 On macOS, open the folder in Cursor, then run:
 
 ```bash
-cd /path/to/sec-filing-nlp-research
+cd /path/to/nlp-research
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -128,7 +129,8 @@ risk. The clustered bootstrap resamples issuers because repeat filings from one 
 are not independent observations.
 
 See `docs/research_design.md`, `docs/model_math.md`, `docs/system_design.md`,
-`docs/results_interpretation.md` and `docs/interview_guide.md` for the full rationale.
+`docs/results_interpretation.md` and `docs/project_notes.md` for the full rationale and
+the choices made along the way.
 
 ## References
 
